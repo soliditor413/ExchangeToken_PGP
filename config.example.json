@@ -1,20 +1,24 @@
 {
-  "rpc": "https://api.elastos.io/pgp",
-  "contractAddress": "0xFF60725F03531DCeE7f91d731cd002Fc78aB497F",
-  "btcdAddress": "0xF9BF836FEd97a9c9Bfe4D4c28316b9400C59Cc6B",
-  "pgpUsdtAddress": "0xdF72788af68E7902F61377D246Dd502b0b383385",
-  "btcdDecimals": 18,
-  "gas": {
+  "pgp": {
+    "rpc": "https://api.elastos.io/pgp",
+    "chainId": 860621,
+    "exchangeContract": "0xFF60725F03531DCeE7f91d731cd002Fc78aB497F",
+    "bridgeContract": "0xDBB35259372B2f0cB6b85dD31761C0fB3652Fd11",
+    "btcdAddress": "0xF9BF836FEd97a9c9Bfe4D4c28316b9400C59Cc6B",
+    "pgpUsdtAddress": "0xdF72788af68E7902F61377D246Dd502b0b383385",
+    "btcdDecimals": 18,
     "gasLimit": 300000
   },
-  "transactions": [
-    {
-      "privateKey": "0x你的私钥1",
-      "amount": "1.0"
-    },
-    {
-      "privateKey": "0x你的私钥2",
-      "amount": "2.5"
-    }
-  ]
+  "bsc": {
+    "chainId": 56,
+    "usdtAddress": "0x55d398326f99059fF775485246999027B3197955"
+  },
+  "distribution": {
+    "btcdMin": "0.1",
+    "btcdMax": "1.0",
+    "delayMin": 5000,
+    "delayMax": 30000,
+    "pgaAmount": "0.05",
+    "bnbAmount": "0.01"
+  }
 }

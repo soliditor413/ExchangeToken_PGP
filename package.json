@@ -1,13 +1,13 @@
 {
   "name": "exchange-token-pgp",
-  "version": "1.0.0",
-  "description": "批量调用 PGP 链上 ExchangeToken 合约的 Node.js 脚本",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "PGP 链批量操作工具",
+  "main": "src/index.js",
   "scripts": {
-    "start": "node index.js",
-    "check": "node index.js --dry-run"
+    "start": "node src/index.js"
   },
   "dependencies": {
+    "dotenv": "^16.4.0",
     "ethers": "^6.13.0"
   }
 }
