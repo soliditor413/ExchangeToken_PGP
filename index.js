@@ -85,7 +85,7 @@ async function executeExchange(wallet, config, amountWei, index, total, nonceRef
 
   if (allowance < amountWei) {
     console.log(`${tag} 授权不足，发起 approve 交易...`);
-    const approveTx = await btcdContract.approve(contractAddress, ethers.MaxUint256, {
+    const approveTx = await btcdContract.approve(contractAddress, amountWei, {
       nonce: nonceRef.value++
     });
     console.log(`${tag} Approve 交易已发送: ${approveTx.hash}`);
